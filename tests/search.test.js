@@ -38,8 +38,3 @@ test('counts a repeated search term only once', () => {
   const repeated = searchDocs(docs, 'rust rust RUST');
   assert.deepStrictEqual(repeated, single);
 });
-
-
-
-
-
